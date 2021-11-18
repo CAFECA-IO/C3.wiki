@@ -1,16 +1,37 @@
-# C3 Design
-
-## Role
+# Role
 - User
 - Contract Manager
 - Agent
 - Auditor
 
-## Data in Contract
+# Data in Contract
 - fee
 - tunnelContract
-- applicationList
+- applications
+- cases
 - agents
 
-## Data in Application
+# Data in Application
+- applicationId
+- fee
+- toAddress
+- toChain
+- toContract
+- assetType
+- assetContract
+- assetAmount
+- assetDecimals
+- assetName
+- assetSymbol
+- assetId
 
+- agent
+- agentR
+- agentS
+- agentV
+- result
+- createTime
+- expiredTime
+- audited
+
+#
