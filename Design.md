@@ -12,6 +12,8 @@
 - agents
 
 # Data in Application
+- caseId
+
 - applicationId
 - fee
 - toAddress
@@ -37,4 +39,27 @@
 
 - audited
 
-#
+# Data in Case
+- fee
+- toAddress
+- fromChain
+- fromContract
+- toChain
+- toContract
+- assetType
+- assetContract
+- assetAmount
+- assetDecimals
+- assetName
+- assetSymbol
+- assetId
+- createTime
+- expiredTime
+
+- agent
+- agentR
+- agentS
+- agentV
+- result
+
+- audited
