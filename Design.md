@@ -12,9 +12,8 @@
 - agents
 
 # Data in Application
-- caseId
-
 - applicationId
+
 - fee
 - toAddress
 - fromChain
@@ -40,6 +39,9 @@
 - audited
 
 # Data in Case
+- caseId
+
+- applicationId
 - fee
 - toAddress
 - fromChain
