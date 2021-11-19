@@ -26,14 +26,15 @@
 - assetName
 - assetSymbol
 - assetId
+- createTime
+- expiredTime
 
 - agent
 - agentR
 - agentS
 - agentV
 - result
-- createTime
-- expiredTime
+
 - audited
 
 #
