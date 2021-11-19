@@ -15,6 +15,8 @@
 - applicationId
 - fee
 - toAddress
+- fromChain
+- fromContract
 - toChain
 - toContract
 - assetType
