@@ -64,6 +64,11 @@
 - agentV
 - result
 
+- executor
+- executorR
+- executorS
+- executorV
+
 - audited
 
 # Punish
